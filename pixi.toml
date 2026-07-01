@@ -1,0 +1,12 @@
+[workspace]
+authors = ["Benjamin-Yu-Sheng-Chang <benji.chang@mail.utoronto.ca>"]
+channels = ["conda-forge"]
+name = "HF-DeepRL-Course"
+platforms = ["win-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "==3.10.12"
+pip = ">=26.1.2,<27"
