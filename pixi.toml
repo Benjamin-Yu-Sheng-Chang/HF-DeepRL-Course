@@ -1,12 +1,17 @@
 [workspace]
 authors = ["Benjamin-Yu-Sheng-Chang <benji.chang@mail.utoronto.ca>"]
-channels = ["conda-forge"]
+channels = ["conda-forge", "pytorch", "nvidia"]
 name = "HF-DeepRL-Course"
 platforms = ["win-64"]
 version = "0.1.0"
 
-[tasks]
+[activation.env]
+CUDA_VISIBLE_DEVICES = "0"
 
 [dependencies]
-python = "==3.10.12"
-pip = ">=26.1.2,<27"
+pytorch = ">=2.5.1,<3"
+torchvision = ">=0.20.1,<0.21"
+torchaudio = ">=2.5.1,<3"
+pytorch-cuda = "12.4.*"
+pytest = ">=9.1.1,<10"
+
